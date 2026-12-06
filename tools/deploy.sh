@@ -1,7 +1,7 @@
 #!/usr/bin/env sh
 # Deploys realm/ to gno.land/r/<your address>/pedigree on a Gno.land network.
 # Usage: sh tools/deploy.sh <key-name> <remote> <chain-id>
-#   e.g. sh tools/deploy.sh mykey https://rpc.test11.testnets.gno.land:443 test11
+#   e.g. sh tools/deploy.sh mykey https://rpc.onyx.testnets.gno.land:443 onyx-1
 # Check the current testnet RPC and chain id at https://docs.gno.land/resources/gnoland-networks
 # The key must hold testnet GNOT (faucet: https://faucet.gno.land). You type the key password.
 set -eu

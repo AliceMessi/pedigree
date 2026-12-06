@@ -4,8 +4,8 @@
 
 Pedigree is a realm on [Gno.land](https://gno.land). Its pages render directly in gnoweb, so the "app" is a link you can print on a QR sticker.
 
-- **Testnet realm:** `gno.land/r/<deployer>/pedigree` (link added after deployment)
-- **Demo video:** (link added after recording)
+- **Live on the Onyx testnet (`onyx-1`):** https://onyx.testnets.gno.land/r/g19n2fg86lspwe67efy0g668s8kv2cgnz73cafx3/pedigree (realm `gno.land/r/g19n2fg86lspwe67efy0g668s8kv2cgnz73cafx3/pedigree`, demo data loaded with `tools/demo-data.sh`)
+- **Demo video (1:55):** https://youtu.be/PCm2_sP7wOE
 
 ![A product page: history, workshop entries and the buyer checklist](media/product.png)
 
